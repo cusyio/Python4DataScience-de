@@ -22,6 +22,7 @@ Notfälle, wenn Zweige für ältere Versionen erstellt werden müssen.
 Added
 ~~~~~
 
+* 📝 Add gh secure
 * 📝 Add python-sbom
 * 📝 Add git mergetool
 * 📝 Adopt Git 2.56 features
@@ -42,6 +43,8 @@ Added
 Changed
 ~~~~~~~
 
+* 📝 Update delta cli tool for git
+* 📝 Update prek checks
 * 📝 Update the section on data cleaning
 
   * Add validation categories and procedures

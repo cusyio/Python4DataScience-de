@@ -35,7 +35,7 @@ prek-Checks
     :abbr:`u.a. (unter anderem)`:
 
     ``python-no-log-warn``
-        such nach der veralteten ``.warn()``-Methode von Python-Loggern
+        such nach der veralteten :meth:`.warn`-Methode von Python-Loggern
     ``python-use-type-annotations``
         erzwingt, dass Type-Annotations anstelle von Type-Comments verwendet
         werden
@@ -49,41 +49,45 @@ prek-Checks
         erkennt, dass Inline-Code in normalem Text in reStructuredText verwendet
         wird
     ``text-unicode-replacement-char``
-        verhindert Dateien, die UTF-8-Unicode-Replacement-Character enthalten
+        verhindert Dateien, die UTF-8-Unicode-Replacement-Zeichen enthalten
 
-Linter und Formatierer
-    Sie werden in eigenen Repositories bereitgestellt, :abbr:`u.a. (unter
-    anderem)`:
+.. seealso::
+    * `Supported hooks <https://pre-commit.com/hooks.html>`_
+    * `Sourcegraph: file:^\.pre-commit-config\.yaml$
+      <https://sourcegraph.com/search?q=context:global+file:%5E.pre-commit-hooks.yaml>`_
+    * `Sourcegraph: file:^\.pre-commit-hooks\.yaml$ \"types: [python]\"
+      <https://sourcegraph.com/search?q=context:global+file:%5E.pre-commit-hooks.yaml%24+%22types:+%5Bpython%5D%22>`_
 
-    `autopep8 <https://github.com/pre-commit/mirrors-autopep8>`_
-        stellt `autopep8 <https://github.com/hhatto/autopep8>`__ für prek bereit
-    `mypy <https://github.com/pre-commit/mirrors-mypy>`_
-        stellt `mypy <https://github.com/python/mypy>`__ bereit
-    `pyproject-fmt <https://github.com/tox-dev/pyproject-fmt>`_
-        formattiert :file:`pyproject.toml`-Dateien
-    `validate-pyproject <https://github.com/abravalheri/validate-pyproject>`_
-        überprüft :file:`pyproject.toml`-Dateien
-    `sp-repo-review <https://github.com/scientific-python/cookie>`_
-        evaluiert bestehende Repos anhand der `Scientific Python-Richtlinien
-        <https://learn.scientific-python.org/development/>`_.
-    `clang-format <https://github.com/pre-commit/mirrors-clang-format>`_
-        stellt `clang-format-wheel
-        <https://github.com/ssciwr/clang-format-wheel>`__ bereit
-    `csslint <https://github.com/pre-commit/mirrors-csslint>`_
-        stellt `csslint <https://github.com/CSSLint/csslint>`__ bereit
-    `scss-lint <https://github.com/pre-commit/mirrors-scss-lint>`_
-        stellt `scss-lint <https://github.com/sds/scss-lint>`__ bereit
-    `eslint <https://github.com/pre-commit/mirrors-eslint>`_
-        stellt `eslint <https://github.com/eslint/eslint>`__ bereit
-    `fixmyjs <https://github.com/pre-commit/mirrors-fixmyjs>`_
-        stellt `fixmyjs <https://github.com/jshint/fixmyjs>`__ bereit
-    `prettier <https://github.com/pre-commit/mirrors-prettier>`_
-        stellt `prettier <https://github.com/prettier/prettier>`__ bereit
+Python
+------
 
-`ruff-pre-commit <https://github.com/astral-sh/ruff-pre-commit>`_
+`Python Code Quality Authority <https://github.com/pycqa>`_
+    Codequalitätswerkzeuge (und Plugins) für die Programmiersprache Python:
+
+    `PyCQA/isort <https://github.com/PyCQA/isort>`_
+        sortiert Python-Importe
+    `PyCQA/flake8 <https://github.com/PyCQA/flake8>`_
+        fördert die Durchsetzung eines konsistenten Python-Stils
+    `PyCQA/autoflake <https://github.com/PyCQA/autoflake>`_
+        entfernt unbenutzte Importe und unbenutzte Variablen aus Python-Code
+    `PyCQA/bandit <https://github.com/PyCQA/bandit>`_
+        Werkzeug zum Auffinden von Sicherheitslücken in Python-Code
+    `pylint-dev/pylint <https://github.com/pylint-dev/pylint>`_
+        Python-Linter
+    `prospector-dev/prospector <https://github.com/prospector-dev/prospector>`_
+        analysiert Python-Code mit Prospector
+    `PyCQA/doc8 <https://github.com/PyCQA/doc8>`_
+        führt doc8 zum Linting von Dokumenten aus
+    `PyCQA/docformatter <https://github.com/PyCQA/docformatter>`_
+        formatiert docstrings gemäß :pep:`257`
+    `PyCQA/pydocstyle <https://github.com/PyCQA/pydocstyle>`_
+        statisches Analysewerkzeug zur Überprüfung der Einhaltung von
+        Python-Docstring-Konventionen.
+
+`astral-sh/ruff-pre-commit <https://github.com/astral-sh/ruff-pre-commit>`_
     pre-commit-Hook für :doc:`../../../qa/ruff`
 
-`black <https://github.com/psf/black>`_
+:doc:`../../../qa/black`
     für die Formatierung von Python-Code
 
     ``black``
@@ -91,48 +95,46 @@ Linter und Formatierer
     ``black-jupyter``
         Python-Code-Formattierer für Jupyter-Notebooks
 
-Python Code Quality Authority
-    Codequalitätswerkzeuge (und Plugins) für die Programmiersprache Python:
-
-    `flake8 <https://github.com/PyCQA/flake8>`_
-        fördert die Durchsetzung eines konsistenten Python-Stils
-    `autoflake <https://github.com/PyCQA/autoflake>`_
-        entfernt unbenutzte Importe und unbenutzte Variablen aus Python-Code
-    `bandit <https://github.com/PyCQA/bandit>`_
-        Werkzeug zum Auffinden von Sicherheitslücken in Python-Code
-    `pydocstyle <https://github.com/PyCQA/pydocstyle>`_
-        statisches Analysewerkzeug zur Überprüfung der Einhaltung von
-        Python-Docstring-Konventionen.
-    `docformatter <https://github.com/PyCQA/docformatter>`_
-        formatiert docstrings gemäß :pep:`257`
-    `pylint <https://github.com/pylint-dev/pylint>`_
-        Python-Linter
-    `doc8 <https://github.com/PyCQA/doc8>`_
-        führt doc8 zum Linting von Dokumenten aus
-    `prospector <https://github.com/prospector-dev/prospector>`_
-        analysiert Python-Code mit Prospector
-    `isort <https://github.com/PyCQA/isort>`_
-        sortiert Python-Importe
+`asottile/reorder-python-imports <https://github.com/asottile/reorder-python-imports>`_
+    ordnet Importe in Python-Dateien neu an
+`pre-commit/mirrors-autopep8 <https://github.com/pre-commit/mirrors-autopep8>`_
+    stellt `autopep8 <https://github.com/hhatto/autopep8>`__ für prek bereit
+`pre-commit/mirrors-mypy <https://github.com/pre-commit/mirrors-mypy>`_
+    stellt `mypy <https://github.com/python/mypy>`__ bereit
+`scientific-python/cookie <https://github.com/scientific-python/cookie>`_
+    evaluiert bestehende Repos anhand der `Scientific Python-Richtlinien
+    <https://learn.scientific-python.org/development/>`_.
+`pypa/pip-tools <https://github.com/pypa/pip-tools>`_
+    kompiliert automatisch Anforderungen
+`asottile/pyupgrade <https://github.com/asottile/pyupgrade>`_
+    aktualisiert automatisch die Syntax für neuere Versionen
+`asottile/dead <https://github.com/asottile/dead>`_
+    erkkent toten Python-Code
+`Lucas-C/pre-commit-hooks-safety <https://github.com/Lucas-C/pre-commit-hooks-safety>`_
+    analysiert Python-Requirements auf bekannte Sicherheitsschwachstellen
 
 .. _nbqa:
 
+Jupyter Notebooks
+-----------------
+
 `nbQA <https://github.com/nbQA-dev/nbQA>`__
-    führt isort, pyupgrade, mypy, pylint, flake8 und mehr auf Jupyter Notebooks
-    aus:
+    führt :doc:`../../../qa/isort`, pyupgrade, :doc:`../../../qa/mypy`, pylint,
+    :doc:`../../../qa/flake8` und mehr auf Jupyter Notebooks aus:
 
     ``nbqa``
         führt jedes Standard-Python-Codequalitätswerkzeug auf einem
         Jupyter-Notebook aus
     ``nbqa-black``
-        führt ``black`` auf einem Jupyter-Notebook aus
+        führt :doc:`../../../qa/black` auf einem Jupyter-Notebook aus
     ``nbqa-check-ast``
         führt ``check-ast`` auf einem Jupyter-Notebook aus
     ``nbqa-flake8``
-        führt ``flake8`` auf einem Jupyter-Notebook aus
+        führt :doc:`../../../qa/flake8` auf einem Jupyter-Notebook aus
     ``nbqa-isort``
-        führt ``isort`` auf einem Jupyter-Notebook aus
+        führt :doc:`../../../qa/isort` auf einem Jupyter-Notebook aus
     ``nbqa-mypy``
-        führt ``mypy`` auf einem Jupyter-Notebook aus
+        führt :doc:`../../../qa/mypy` auf einem Jupyter-Notebook aus
     ``nbqa-pylint``
         führt ``pylint`` auf einem Jupyter-Notebook aus
     ``nbqa-pyupgrade``
@@ -144,38 +146,110 @@ Python Code Quality Authority
     ``nbqa-pydocstyle``
         führt ``pydocstyle`` auf einem Jupyter-Notebook aus
     ``nbqa-ruff``
-        führt ``ruff`` auf einem Jupyter-Notebook aus
+        führt :doc:`../../../qa/ruff` auf einem Jupyter-Notebook aus
 
-`blacken-docs <https://github.com/adamchainz/blacken-docs>`_
-    wendet ``black`` auf Python-Codeblöcke in Dokumentationsdateien an
-
-Misc
-
-`pyupgrade <https://github.com/asottile/pyupgrade>`_
-    aktualisiert automatisch die Syntax für neuere Versionen
-`reorder-python-imports <https://github.com/asottile/reorder-python-imports>`_
-    ordnet Importe in Python-Dateien neu an
-`dead <https://github.com/asottile/dead>`_
-    erkkent toten Python-Code
-`python-safety-dependencies-check <https://github.com/Lucas-C/pre-commit-hooks-safety>`_
-    analysiert Python-Requirements auf bekannte Sicherheitsschwachstellen
-`gitlint <https://github.com/jorisroovers/gitlint>`_
-    Git commit message Linter
 `nbstripout <https://github.com/kynan/nbstripout>`_
     entfernt die Ausgabe von Jupyter Notebooks
-`ripsecrets <https://github.com/sirwart/ripsecrets>`_
+
+Shell-Skripte
+-------------
+
+`shellcheck-py/shellcheck-py <https://github.com/shellcheck-py/shellcheck-py>`_
+    Python-Wrapper, der eine `shellcheck
+    <https://shellcheck.net/>`_-Binärdatei bereitstellt
+`openstack/bashate <https://opendev.org/openstack/bashate>`_
+    Tool zur Durchsetzung von Codierungsrichtlinien für Bash-Programme
+
+C, C++
+------
+
+`pre-commit/mirrors-clang-format <https://github.com/pre-commit/mirrors-clang-format>`_
+    ist ein automatischer Code-Formatter aus dem
+    `LLVM-/Clang <https://clang.llvm.org/docs/ClangFormat.html>`_-Projekt
+
+Web
+---
+
+`pre-commit/mirrors-csslint <https://github.com/pre-commit/mirrors-csslint>`_
+    stellt `csslint <https://github.com/CSSLint/csslint>`__ bereit
+`pre-commit/mirrors-scss-lint <https://github.com/pre-commit/mirrors-scss-lint>`_
+    stellt `scss-lint <https://github.com/sds/scss-lint>`__ bereit
+`pre-commit/mirrors-eslint <https://github.com/pre-commit/mirrors-eslint>`_
+    stellt `eslint <https://github.com/eslint/eslint>`__ bereit
+`pre-commit/mirrors-fixmyjs <https://github.com/pre-commit/mirrors-fixmyjs>`_
+    stellt `fixmyjs <https://github.com/jshint/fixmyjs>`__ bereit
+`pre-commit/mirrors-prettier <https://github.com/pre-commit/mirrors-prettier>`_
+    stellt `prettier <https://github.com/prettier/prettier>`__ bereit
+`standard/standard <https://github.com/standard/standard>`_
+    JavaScript-Styleguide, Linter und Formatierer
+
+Konfigurationsdateien
+---------------------
+
+`pyproject-fmt <https://github.com/tox-dev/pyproject-fmt>`_
+    formattiert :file:`pyproject.toml`-Dateien
+`validate-pyproject <https://github.com/abravalheri/validate-pyproject>`_
+    überprüft :file:`pyproject.toml`-Dateien
+`python-jsonschema/check-jsonschema <https://github.com/python-jsonschema/check-jsonschema>`_
+    für die JSON-Schema-Validierung mit Pre-Commit-Hooks und
+    :ref:`github-actions`-Workflows
+`rhysd/actionlint <https://github.com/rhysd/actionlint>`_
+    ist ein statischer Checker für :ref:`github-actions`-Workflow-Dateien
+`google/yamlfmt <https://github.com/google/yamlfmt>`_
+    ist ein erweiterbares Befehlszeilen-Tool und eine Bibliothek zum Formatieren
+    von :doc:`/data-processing/serialisation-formats/yaml/index`-Dateien
+`adrienverge/yamllint <https://github.com/adrienverge/yamllint>`_
+    überprüft nicht nur die syntaktische Korrektheit, sondern auch
+    Unregelmäßigkeiten wie die Wiederholung von Schlüsseln und formale Probleme
+    wie Zeilenlänge, führende Leerzeichen, Einrückungen :abbr:`usw (und so
+    weiter)`.
+
+Text, Dokumentation und Prosa
+-----------------------------
+
+`adamchainz/blacken-docs <https://github.com/adamchainz/blacken-docs>`_
+    wendet :doc:`../../../qa/black` auf Python-Codeblöcke in
+    Dokumentationsdateien an
+`crate-ci/typos <https://github.com/crate-ci/typos>`_
+    findet und korrigiert Rechtschreibfehler im Quellcode
+`amperser/proselint <https://codeberg.org/amperser/proselint>`_
+    ein Linter für englische Prosa
+`codespell-project/codespell <https://github.com/codespell-project/codespell>`_
+    überprüft Code auf häufige Rechtschreibfehler
+
+Commit-Nachrichten
+------------------
+
+`jorisroovers/gitlint <https://github.com/jorisroovers/gitlint>`_
+    überprüft eure Commit-Meldungen auf die Einhaltung stilistischer Vorgaben.
+`commitizen-tools/commitizen <https://github.com/commitizen-tools/commitizen>`_
+    erstellt Commit-Regeln für Projekte – automatische Versionserhöhung  und
+    Erstellung des Changelogs
+
+.. _preck-sec:
+
+Secret-Scanning und Security
+----------------------------
+
+`sirwart/ripsecrets <https://github.com/sirwart/ripsecrets>`_
     verhindert, dass geheime Schlüssel in euren Quellcode aufgenommen werden
-`detect-secrets <https://github.com/Yelp/detect-secrets>`_
+`Yelp/detect-secrets <https://github.com/Yelp/detect-secrets>`_
     erkennt Zeichenfolgen mit hoher Entropie, bei denen es sich wahrscheinlich
     um Passwörter handelt
-`pip-compile <https://github.com/jazzband/pip-tools>`_
-    kompiliert automatisch Anforderungen
+`trufflesecurity/trufflehog <https://github.com/trufflesecurity/trufflehog>`_
+    findet, überprüft und analysiert durchgesickerte Anmeldedaten
+`gitleaks/gitleaks <https://github.com/gitleaks/gitleaks>`_
+    erkennt vertrauliche Daten wie Passwörter, API-Schlüssel und Tokens in
+    Git-Repos, Dateien und allem, was über ``stdin`` verfügbar ist.
+`thoughtworks/talisman <https://github.com/thoughtworks/talisman>`_
+    zum Erkennen und Verhindern, dass vertrauliche Informationen eingecheckt
+    werden
+
+Lizenzen
+--------
+
+`fsfe/reuse-tool <https://codeberg.org/fsfe/reuse-tool>`_
+    ist ein Tool zur Einhaltung der `REUSE
+    <https://reuse.software>`_-Empfehlungen
 `kontrolilo <https://github.com/kontrolilo/kontrolilo>`_
     Werkzeug zur Kontrolle der Lizenzen für OSS-Abhängigkeiten
-
-.. seealso::
-    * `Supported hooks <https://pre-commit.com/hooks.html>`_
-    * `Sourcegraph: file:^\.pre-commit-config\.yaml$
-      <https://sourcegraph.com/search?q=context:global+file:%5E.pre-commit-hooks.yaml>`_
-    * `Sourcegraph: file:^\.pre-commit-hooks\.yaml$ \"types: [python]\"
-      <https://sourcegraph.com/search?q=context:global+file:%5E.pre-commit-hooks.yaml%24+%22types:+%5Bpython%5D%22>`_
