@@ -23,6 +23,9 @@ Added
 ~~~~~
 
 * 📝 Add gh secure
+
+  * Add a SECURITY.md file
+
 * 📝 Add python-sbom
 * 📝 Add git mergetool
 * 📝 Adopt Git 2.56 features

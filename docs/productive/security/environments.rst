@@ -214,3 +214,36 @@ Ihr könnt zizmor auch zusammen mit :doc:`../git/advanced/hooks/prek` verwenden:
 
 .. seealso::
    * :ref:`zizmorcore`
+
+gh secure
+~~~~~~~~~
+
+`gh secure <https://github.com/GitHubSecurityLab/gh-secure>`_ ist eine
+GitHub-CLI-Erweiterung für öffentliche Repositories. Sie überprüft und aktiviert
+fünf Einstellungen:
+
+* Zweigschutz
+* private Schwachstellenmeldung
+* Secret-Scan mit Push-Schutz
+* Dependabot-Warnungen und Sicherheitsupdates
+* Code-Scan mit CodeQL
+
+Ihr könnt ``gh secure`` installieren mit `GitHub CLI
+<https://cli.github.com/>`_:
+
+.. code-block:: console
+
+   $ gh extension install GitHubSecurityLab/gh-secure
+   …
+   ✓ Installed extension GitHubSecurityLab/gh-secure
+
+Mit ``--dry-run`` könnt ihr euch eine Vorschau der Änderungen anzeigen lassen
+und euch warnen, bevor der Zweigschutz in einem Repository mit aktiven
+Regelsätzen aktiviert wird. Wenn die Änderungen für euch passen, könnt ihr sie
+übernehmen mit ``gh secure --yes``.
+
+.. seealso::
+   * `Secret scanning for GitHub Actions workflow logs is generally available
+     <https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/>`_
+   * `Secure your repository in two minutes with gh secure
+     <https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/>`_
