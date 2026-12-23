@@ -98,7 +98,8 @@ Eine Beispielkonfiguration findet ihr in `Git config file
 
 delta erweitert jedoch nicht nur die Anzeige von ``git diff``, sondern auch die
 von ``git add --patch``, ``git log --patch``, ``git blame``,  ``git
-rebase``-Merge-Konflikten und ``git show``. Zudem kann delta auch Side-by-Side-Diffs anzuzeigen , :abbr:`z.B. (zum Beispiel)`:
+rebase``-Merge-Konflikten und ``git show``. Zudem kann delta auch
+Side-by-Side-Diffs anzuzeigen , :abbr:`z.B. (zum Beispiel)`:
 
 .. figure:: delta-side-by-side-diff.png
    :alt: Side-by-Side-Diffs mit delta
@@ -108,6 +109,26 @@ Ihr könnt dies auch global konfigurieren mit:
 .. code-block:: console
 
    $ git config --global delta.side-by-side true
+
+.. versionadded:: 0.24.0
+   `delta 0.24.0 <https://github.com/dandavison/delta/releases/tag/0.24.0>`_
+   verwandelt die experimentelle ``delta-TUI`` in ein lokales Tool zur
+   Code-Überprüfung. Comment-Threads werden an Zeilen eines Diffs oder an
+   Dateien angehängt, in einer SQLite-Datenbank innerhalb des Git-Verzeichnisses
+   gespeichert und können mit den Review-Comments eines GitHub-Pull-Requests
+   synchronisiert werden. Ein Coding-Agent liest und beantwortet Threads über
+   die ``delta tui threads listen``-Funktion.
+
+   Außerdem enthält die Version auch ``delta cat`` und ``delta rgi``, eine
+   interaktive Suche, die auf :ref:`ripgrep` und `fzf
+   <https://junegunn.github.io/fzf/>`_ basiert.
+
+.. versionadded:: 0.25.0
+   `delta 0.25.0 <https://github.com/dandavison/delta/releases/tag/0.25.0>`_
+   markiert Unterschiede zwischen ``LF``- und ``CRLF``-Zeilenenden, und
+   ``delta`` ohne Argumente öffnet die TUI.
+
+.. _ripgrep:
 
 ripgrep
 -------
