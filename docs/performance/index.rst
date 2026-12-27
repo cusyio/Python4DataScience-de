@@ -115,11 +115,12 @@ aus:
     :maxdepth: 0
 
     tracing
+    tachyon
     ipython-profiler.ipynb
     scalene.ipynb
     tprof
     memray
-    tachyon
+    codspeed
 
 1. Suche nach bestehenden Implementierungen
 -------------------------------------------
